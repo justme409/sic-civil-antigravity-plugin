@@ -2,13 +2,14 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "sic-civil",
   "displayName": "Civil",
-  "version": "0.3.1",
-  "description": "Ask about your SI Civil civil construction tenders and projects: estimates, ITPs and hold points, SWMS, the programme, lots and risks.",
+  "version": "0.4.0",
+  "description": "Open interactive 3D civil models, contractor payment claims, programme Gantt charts, estimates, ITPs, SWMS, lots, and initial tender uploads inside Antigravity.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "What projects am I on in SI Civil?",
-    "What hold points apply to the raised platform ramps?",
-    "Where will the programme be on 10 May 2027?"
+    "Open the interactive 3D model for my project",
+    "Open payment claims and check conformed lots ready to claim",
+    "Open the programme Gantt grouped by work area",
+    "Start an initial tender upload for a new job"
   ],
   "author": {
     "name": "Applied Ontologies Pty Ltd",

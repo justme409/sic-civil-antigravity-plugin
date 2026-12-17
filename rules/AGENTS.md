@@ -1,13 +1,10 @@
 # Civil (SI Civil)
 
-The Civil MCP tools read the SI Civil projects the signed-in person is appointed to: civil construction work
-such as roads, kerbs, drainage, pavements and streetscapes.
+The Civil MCP tools connect to the SI Civil projects the signed-in person is appointed to: civil construction work such as roads, bridges, kerbs, drainage, pavements, and streetscapes.
 
-- Start with `my_projects` to see the projects and the person's role on each.
-- `project_status`, `whats_waiting`, `programme_position`, `lot_status` and `list_risks` answer where a project stands.
-- `find_documents` lists documents (ITPs, method statements, SWMS, plans, drawings) and `read_document` reads one in full.
-- `hold_witness_schedule` gives the hold and witness points of an ITP, with who releases each.
-- `search_project` searches everything on the project.
-- `add_comment` drafts a comment for the team on a document, lot or ITP item.
+- Start with `my_projects` for active jobs and roles, or `list_feasibility_plans` for feasibility studies.
+- Open interactive workspaces right in chat or the side pane: `open_3d_model`, `open_payment_claims`, `open_programme`, `open_estimate`, `open_quality_safety`, and `open_tender_upload`.
+- Update project state from chat: `update_lot_status`, `update_payment_claim`, `start_tender_upload`, `attach_tender_files`, `upload_project_document`, and `add_comment`.
+- Query project records: `project_status`, `whats_waiting`, `programme_position`, `lot_status`, `list_risks`, `find_documents`, `read_document`, `hold_witness_schedule`, and `search_project`.
 
-Name the document, ITP item, lot or milestone each answer comes from. What a person sees follows their role.
+Name the document, ITP item, lot, or milestone each answer comes from. What a person sees follows their role.
